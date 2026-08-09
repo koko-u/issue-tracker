@@ -1,0 +1,22 @@
+<!-- Footer -->
+<footer class="text-center text-white mt-auto" style="background-color: #0a4275;">
+    <!-- Grid container -->
+    <div class="container p-2 pb-0">
+        <!-- Section: CTA -->
+        <section class="">
+            <p class="d-flex justify-content-center align-items-center">
+                <span class="me-3">Register for free</span>
+                <button type="button" class="btn btn-outline-light btn-rounded">Sign up!</button>
+            </p>
+        </section>
+        <!-- Section: CTA -->
+    </div>
+    <!-- Grid container -->
+    <!-- Copyright -->
+    <div class="text-center p-2" style="background-color: rgba(0, 0, 0, 0.2);">
+        © 2026 Copyright:
+        <a class="text-white link-offset-1 link-offset-2-hover link-opacity-50" href="https://example.com/">issue-tracker.co.jp</a>
+    </div>
+    <!-- Copyright -->
+</footer>
+<!-- Footer -->
