@@ -1,4 +1,4 @@
-package jp.co.kokou.issuetracker.advices;
+package jp.co.kokou.issuetracker.shared.advices;
 
 import lombok.RequiredArgsConstructor;
 

@@ -1,30 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
             {% block title %}
-            Issue Tracker
+                Issue Tracker
             {% endblock %}
-    </title>
-    <link rel="stylesheet"
-          href="/webjars/bootswatch-flatly/5.3.3/bootstrap.min.css">
-
-    {% if livereload is defined and livereload %}
-        <script src="http://localhost:35729/livereload.js"></script>
-    {% endif %}
-</head>
-<body class="d-flex flex-column min-vh-100">
-    {% block "header" %}
-        {% include "partials/header" %}
-    {% endblock %}
-<main class="flex-grow-1">
-        {% block content %}{% endblock %}
-</main>
-    {% block "footer" %}
-        {% include "partials/footer" %}
-    {% endblock %}
-<script src="/webjars/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
-</body>
+        </title>
+        <link rel="stylesheet"
+              href="/webjars/bootswatch-flatly/5.3.3/bootstrap.min.css">
+        {% if livereload is defined and livereload %}
+            <script src="http://localhost:35729/livereload.js"></script>
+        {% endif %}
+    </head>
+    <body class="d-flex flex-column min-vh-100">
+        {% block "header" %}
+            {% include "partials/header" %}
+        {% endblock %}
+        <main class="flex-grow-1">
+            {% block content %}{% endblock %}
+        </main>
+        {% block "footer" %}
+            {% include "partials/footer" %}
+        {% endblock %}
+        <script src="/webjars/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+    </body>
 </html>

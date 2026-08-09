@@ -14,11 +14,11 @@
             <div class="collapse navbar-collapse" id="navbarColor01">
                 <ul class="navbar-nav me-auto">
                     <li class="nav-item">
-                        <a class="nav-link {% if currentMenu is not defined or currentMenu == 'home' %}active{% endif %}"
+                        <a class="nav-link {% if model.currentMenu is not defined or model.currentMenu == 'home' %}active{% endif %}"
                            href="/">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link {% if currentMenu == 'issues' %}active{% endif %}"
+                        <a class="nav-link {% if model.currentMenu == 'issues' %}active{% endif %}"
                            href="/issues">Issues</a>
                     </li>
                 </ul>

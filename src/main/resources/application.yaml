@@ -1,3 +1,9 @@
 spring:
   application:
     name: issue-tracker
+  datasource:
+    url: jdbc:postgresql://${DATABASE_HOST}:${DATABASE_PORT}/${DATABASE_NAME}
+    username: ${DATABASE_USER}
+    password: ${DATABASE_PASSWORD}
+server:
+  port: 3000

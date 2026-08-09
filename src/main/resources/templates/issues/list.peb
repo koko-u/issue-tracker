@@ -1,0 +1,23 @@
+{% extends "layouts/base" %}
+{% block title %}Issue List{% endblock %}
+{% block content %}
+    <div class="container">
+        <h2 class="my-4">Current Issues</h2>
+        <table class="table table-striped">
+            <thead class="thead-dark">
+                <tr>
+                    <th>ID</th>
+                    <th>Summary</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for issue in model.issues %}
+                    <tr>
+                        <td>{{ issue.id }}</td>
+                        <td>{{ issue.summary }}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% endblock %}
